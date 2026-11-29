@@ -434,35 +434,30 @@ details p{
   </h1>
   <div class="hdr-bot">
     <div class="hdr-tools">
-      <button type="button" class="mbtn" id="mbtn"
-        onclick="toggleBgm()">🔇 Musik Aus</button>
+      <button type="button" class="mbtn" id="mbtn" onclick="toggleBgm()">🔇 Musik Aus</button>
       <div class="langs">
-        <label for="lang-de" class="flg flg-de"
-          onclick="setLang('de')">🇩🇪</label>
-        <label for="lang-en" class="flg flg-en"
-          onclick="setLang('en')">🇬🇧</label>
+        <label for="lang-de" class="flg flg-de" onclick="setLang('de')">🇩🇪</label>
+        <label for="lang-en" class="flg flg-en" onclick="setLang('en')">🇬🇧</label>
       </div>
     </div>
     <div class="cp">
-      <a id="b1" href="/reise-alert/meine-hotelsuche.html"
-        class="seg locked">
+      <a id="b1" href="/reise-alert/meine-hotelsuche.html" class="seg locked">
         <span class="lock-ico">🔒 </span>
         <span class="de-txt">🏨 Hotelsuche</span>
         <span class="en-txt">🏨 Hotel Search</span>
       </a>
-      <a id="b2" href="/reise-alert/meine-flugbuchungen.html"
-        class="seg locked">
+      <a id="b2" href="/reise-alert/meine-flugbuchungen.html" class="seg locked">
         <span class="lock-ico">🔒 </span>
         <span class="de-txt">✈️ Meine Flugbuchungen ➡️</span>
         <span class="en-txt">✈️ My Flight Bookings ➡️</span>
       </a>
-      <a id="b3" href="/reise-alert/index.html"
-        class="seg locked">
+      <a id="b3" href="/reise-alert/index.html" class="seg locked">
         <span class="lock-ico">🔒 </span>
         <span class="de-txt">✈️ Flugsuche ➡️</span>
         <span class="en-txt">✈️ Flight Search ➡️</span>
       </a>
-      <a id="b_feedback" href="#lb_feedback" class="seg">
+      <a id="b_feedback" href="#lb_feedback" class="seg locked">
+        <span class="lock-ico">🔒 </span>
         <span class="de-txt">💬 Kritik, Hinweise & Lob</span>
         <span class="en-txt">💬 Feedback & Comments</span>
       </a>
@@ -474,12 +469,8 @@ details p{
     <div class="pic">
       <div class="ptxt">
         <h2>
-          <span class="de-txt">
-            <span class="fly-wide">Du willst fliegen? Dann klicke hier</span>
-          </span>
-          <span class="en-txt">
-            <span class="fly-wide">Want to fly? Click here</span>
-          </span>
+          <span class="de-txt"><span class="fly-wide">Du willst fliegen? Dann klicke hier</span></span>
+          <span class="en-txt"><span class="fly-wide">Want to fly? Click here</span></span>
         </h2>
         <svg class="fly-arrow" viewBox="0 0 170 42" aria-hidden="true">
           <polygon points="163,3 167,13 38,31 44,40 2,39 30,15 35,23"/>
@@ -553,22 +544,11 @@ details p{
     </div>
   </div>
 </div>
-<div id="f1" class="lb"><a href="#_" class="lb-bg"></a>
-<a href="#_" class="lb-x"><span class="de-txt">✖ Schließen</span>
-<span class="en-txt">✖ Close</span></a>
-<img src="LiS.jpg" alt="1"></div>
-<div id="f2" class="lb"><a href="#_" class="lb-bg"></a>
-<a href="#_" class="lb-x"><span class="de-txt">✖ Schließen</span>
-<span class="en-txt">✖ Close</span></a>
-<img src="Strand.jpg" alt="2"></div>
-<div id="f3" class="lb"><a href="#_" class="lb-bg"></a>
-<a href="#_" class="lb-x"><span class="de-txt">✖ Schließen</span>
-<span class="en-txt">✖ Close</span></a>
-<img src="Strand2.jpg" alt="3"></div>
-<div id="f4" class="lb"><a href="#_" class="lb-bg"></a>
-<a href="#_" class="lb-x"><span class="de-txt">✖ Schließen</span>
-<span class="en-txt">✖ Close</span></a>
-<img src="20250205_181003.jpg" alt="4"></div>
+
+<div id="f1" class="lb"><a href="#_" class="lb-bg"></a><a href="#_" class="lb-x"><span class="de-txt">✖ Schließen</span><span class="en-txt">✖ Close</span></a><img src="LiS.jpg" alt="1"></div>
+<div id="f2" class="lb"><a href="#_" class="lb-bg"></a><a href="#_" class="lb-x"><span class="de-txt">✖ Schließen</span><span class="en-txt">✖ Close</span></a><img src="Strand.jpg" alt="2"></div>
+<div id="f3" class="lb"><a href="#_" class="lb-bg"></a><a href="#_" class="lb-x"><span class="de-txt">✖ Schließen</span><span class="en-txt">✖ Close</span></a><img src="Strand2.jpg" alt="3"></div>
+<div id="f4" class="lb"><a href="#_" class="lb-bg"></a><a href="#_" class="lb-x"><span class="de-txt">✖ Schließen</span><span class="en-txt">✖ Close</span></a><img src="20250205_181003.jpg" alt="4"></div>
 
 <div id="lb_feedback" class="lb">
   <a href="#_" class="lb-bg"></a>
@@ -654,7 +634,7 @@ if(wb){
 function unlock(){
   ok=true;
   document.body.classList.add("unlocked");
-  new Array("b1","b2","b3","b4").forEach(function(id){
+  new Array("b1","b2","b3","b4","b_feedback").forEach(function(id){
     const el=document.getElementById(id);
     if(el)el.classList.remove("locked");
   });
@@ -681,7 +661,7 @@ function checkPw(){
     }
   }
 }
-new Array("b1","b2","b3","b4").forEach(function(id){
+new Array("b1","b2","b3","b4","b_feedback").forEach(function(id){
   const el=document.getElementById(id);
   if(el){
     el.addEventListener("click",function(e){
@@ -690,9 +670,7 @@ new Array("b1","b2","b3","b4").forEach(function(id){
         const pm=document.getElementById("pm");
         if(pm){
           pm.style.color="#991b1b";
-          pm.textContent=isEn()
-            ?"🔒 Please enter password"
-            :"🔒 Bitte erst Passwort eingeben";
+          pm.textContent=isEn()?"🔒 Please enter password":"🔒 Bitte erst Passwort eingeben";
         }
         document.getElementById("pi").focus();
       }
