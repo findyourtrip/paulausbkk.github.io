@@ -121,7 +121,7 @@ html,body{
   width:94px;height:40px;border-radius:8px;
   border:1.5px solid #bae6fd;flex-shrink:0;
   overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.4)
-}
+  }
 .btn-p{
   position:absolute;top:0;left:0;margin:0;
   font-size:.95rem;pointer-events:none;user-select:none;
@@ -456,7 +456,7 @@ details p{
         <label for="lang-en" class="flg flg-en" onclick="setLang('en')">🇬🇧</label>
       </div>
     </div>
-   <div class="cp">
+    <div class="cp">
       <a id="b1" href="/reise-alert/meine-hotelsuche.html" class="seg locked">
         <span class="lock-ico">🔒 </span>
         <span class="de-txt">🏨 Hotelsuche</span>
@@ -560,76 +560,45 @@ details p{
     </div>
   </div>
 </div>
-<div id="f1" class="lb">
-  <a href="#_" class="lb-bg"></a>
-  <a href="#_" class="lb-x">
-    <span class="de-txt">✖ Schließen</span>
-    <span class="en-txt">✖ Close</span>
-  </a>
-  <img src="LiS.jpg" alt="1">
-</div>
-<div id="f2" class="lb">
-  <a href="#_" class="lb-bg"></a>
-  <a href="#_" class="lb-x">
-    <span class="de-txt">✖ Schließen</span>
-    <span class="en-txt">✖ Close</span>
-  </a>
-  <img src="Strand.jpg" alt="2">
-</div>
-<div id="f3" class="lb">
-  <a href="#_" class="lb-bg"></a>
-  <a href="#_" class="lb-x">
-    <span class="de-txt">✖ Schließen</span>
-    <span class="en-txt">✖ Close</span>
-  </a>
-  <img src="Strand2.jpg" alt="3">
-</div>
-<div id="f4" class="lb">
-  <a href="#_" class="lb-bg"></a>
-  <a href="#_" class="lb-x">
-    <span class="de-txt">✖ Schließen</span>
-    <span class="en-txt">✖ Close</span>
-  </a>
-  <img src="20250205_181003.jpg" alt="4">
-</div>
+<div id="f1" class="lb"><a href="#_" class="lb-bg"></a><a href="#_" class="lb-x"><span class="de-txt">✖ Schließen</span><span class="en-txt">✖ Close</span></a><img src="LiS.jpg" alt="1"></div>
+<div id="f2" class="lb"><a href="#_" class="lb-bg"></a><a href="#_" class="lb-x"><span class="de-txt">✖ Schließen</span><span class="en-txt">✖ Close</span></a><img src="Strand.jpg" alt="2"></div>
+<div id="f3" class="lb"><a href="#_" class="lb-bg"></a><a href="#_" class="lb-x"><span class="de-txt">✖ Schließen</span><span class="en-txt">✖ Close</span></a><img src="Strand2.jpg" alt="3"></div>
+<div id="f4" class="lb"><a href="#_" class="lb-bg"></a><a href="#_" class="lb-x"><span class="de-txt">✖ Schließen</span><span class="en-txt">✖ Close</span></a><img src="20250205_181003.jpg" alt="4"></div>
 
 <div id="lb_feedback" class="lb">
   <a href="#_" class="lb-bg"></a>
   <div class="box" style="position:relative;z-index:1001;max-width:440px;width:100%;margin:auto;padding:20px;background:#fff;border-radius:12px;">
-    <a href="#_" class="lb-x" style="top:10px;right:10px;position:absolute;">
-      <span class="de-txt">✖ Schließen</span>
-      <span class="en-txt">✖ Close</span>
-    </a>
+    <a href="#_" class="lb-x" style="top:10px;right:10px;position:absolute;"><span class="de-txt">✖ Schließen</span><span class="en-txt">✖ Close</span></a>
     <div class="ct" style="margin-top:15px;">
       <span class="de-txt">💬 Kritik, Hinweise & Lob</span>
       <span class="en-txt">💬 Feedback & Comments</span>
     </div>
     <form
-      action="https://submit-form.com/FQHJy0Ga5"
+      action="https://submit-form.com"
       method="POST"
       style="display:flex;flex-direction:column;gap:10px;margin-top:10px;">
-      <input
-        type="text"
-        name="name"
-        required
-        placeholder="Name"
-        style="height:32px;padding:0 8px;border:1px solid #0284c7;border-radius:6px;">
-      <input
-        type="email"
-        name="email"
-        required
-        placeholder="E-Mail"
-        style="height:32px;padding:0 8px;border:1px solid #0284c7;border-radius:6px;">
-      <textarea
-        name="message"
-        required
-        placeholder="Kritik, Hinweise oder Lob..."
-        style="height:100px;padding:8px;border:1px solid #0284c7;border-radius:6px;resize:none;font-family:sans-serif;"></textarea>
-      <button type="submit" class="pw-btn" style="height:36px;width:100%;">
-        <span class="de-txt">✉️ Absenden</span>
-        <span class="en-txt">✉️ Submit</span>
-      </button>
+      <input type="hidden" name="_redirect" value="https://github.io">
+      <input type="text" name="name" required placeholder="Name" style="height:32px;padding:0 8px;border:1px solid #0284c7;border-radius:6px;">
+      <input type="email" name="email" required placeholder="E-Mail" style="height:32px;padding:0 8px;border:1px solid #0284c7;border-radius:6px;">
+      <textarea name="message" required placeholder="Kritik, Hinweise oder Lob..." style="height:100px;padding:8px;border:1px solid #0284c7;border-radius:6px;resize:none;font-family:sans-serif;"></textarea>
+      <button type="submit" class="pw-btn" style="height:36px;width:100%;"><span class="de-txt">✉️ Absenden</span><span class="en-txt">✉️ Submit</span></button>
     </form>
+  </div>
+</div>
+
+<div id="lb_danke" class="lb">
+  <a href="#_" class="lb-bg"></a>
+  <div class="box" style="position:relative;z-index:1001;max-width:420px;width:100%;margin:auto;padding:24px;background:#fff;border-radius:12px;text-align:center;">
+    <a href="#_" class="lb-x" style="top:10px;right:10px;position:absolute;"><span class="de-txt">✖ Schließen</span><span class="en-txt">✖ Close</span></a>
+    <div style="font-size:2.4rem;margin-bottom:8px;">✅</div>
+    <div class="ct" style="border:none;font-size:1.1rem;color:#15803d;">
+      <span class="de-txt">Vielen Dank! Deine Nachricht wurde erfolgreich versendet.</span>
+      <span class="en-txt">Thank you! Your message has been sent successfully.</span>
+    </div>
+    <p style="font-size:.82rem;color:#475569;margin:6px 0 0 0;">
+      <span class="de-txt">Du wirst automatisch zur Startseite zurückgeleitet...</span>
+      <span class="en-txt">Returning automatically to the start page...</span>
+    </p>
   </div>
 </div>
 
@@ -743,6 +712,17 @@ new Array("b1","b2","b3","b4","b_feedback").forEach(function(id){
     });
   }
 });
+function checkDanke(){
+  if(window.location.hash==="#lb_danke"){
+    setTimeout(function(){
+      if(window.location.hash==="#lb_danke"){
+        window.location.hash="#_";
+      }
+    },4000);
+  }
+}
+window.addEventListener("hashchange",checkDanke);
+checkDanke();
 try{
   const savedLang=localStorage.getItem("pab_lang");
   if(savedLang==="en"||savedLang==="de")setLang(savedLang);
@@ -751,7 +731,3 @@ try{
 </script>
 </body>
 </html>
-
-
-
-  
