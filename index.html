@@ -731,18 +731,6 @@ function checkDanke(){
     },5000);
   }
 }
-  if(window.location.hash==="#lb_danke"){
-    const w=document.getElementById("wOverlay");
-    const c=document.getElementById("enter-chk");
-    if(w)w.style.display="none";
-    if(c)c.checked=true;
-    setTimeout(function(){
-      if(window.location.hash==="#lb_danke"){
-        window.location.hash="#_";
-      }
-    },5000);
-  }
-}
 window.addEventListener("hashchange",checkDanke);
 checkDanke();
 try{
@@ -753,7 +741,6 @@ try{
 </script>
 </body>
 </html>
-
 
 
     
