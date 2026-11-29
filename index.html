@@ -341,7 +341,7 @@ body.unlocked .lock-ico{display:none}
 }
 .bottom-block{margin-top:auto;flex-shrink:0}
 .sub-ct{
-  font-weight:bold;font-size:.86rem;color:var(--d);
+  font-weight:bold;font-size:#86rem;color:var(--d);
   margin:0 0 4px 0
 }
 details{
@@ -444,7 +444,6 @@ details p{
     </svg>
   </div>
 </div>
-
 <audio id="bgm" src="musik.mp3" loop preload="auto"></audio>
 <div class="hdr">
   <h1 class="tit">
@@ -488,6 +487,10 @@ details p{
         <span class="de-txt">✈️ Flugsuche ➡️</span>
         <span class="en-txt">✈️ Flight Search ➡️</span>
       </a>
+      <a id="b_feedback" href="#lb_feedback" class="seg">
+        <span class="de-txt">💬 Kritik, Hinweise & Lob</span>
+        <span class="en-txt">💬 Feedback & Comments</span>
+      </a>
     </div>
   </div>
 </div>
@@ -497,9 +500,7 @@ details p{
       <div class="ptxt">
         <h2>
           <span class="de-txt">
-            <span class="fly-wide">
-              Du willst fliegen? Dann klicke hier
-            </span>
+            <span class="fly-wide">Du willst fliegen? Dann klicke hier</span>
           </span>
           <span class="en-txt">
             <span class="fly-wide">Want to fly? Click here</span>
@@ -522,12 +523,8 @@ details p{
   <div class="box">
     <div class="ct">
       <span>
-        <span class="de-txt">
-          🌟 Unsere Reiseempfehlung die Philippinen
-        </span>
-        <span class="en-txt">
-          🌟 Our Travel Recommendation: The Philippines
-        </span>
+        <span class="de-txt">🌟 Unsere Reiseempfehlung die Philippinen</span>
+        <span class="en-txt">🌟 Our Travel Recommendation: The Philippines</span>
       </span>
       <span class="ct-sub">
         <span class="de-txt">(Klicken zum Vergrößern)</span>
@@ -549,12 +546,8 @@ details p{
   <div class="box">
     <div class="user-alert">
       <div class="user-ct">
-        <span class="de-txt">
-          ⚠️ Wichtige Hinweise für Nutzer dieser Seite
-        </span>
-        <span class="en-txt">
-          ⚠️ Important Notes for Users of this Site
-        </span>
+        <span class="de-txt">⚠️ Wichtige Hinweise für Nutzer dieser Seite</span>
+        <span class="en-txt">⚠️ Important Notes for Users of this Site</span>
       </div>
       <div class="note-space">
         <span class="de-txt">
@@ -580,7 +573,7 @@ details p{
         </button>
       </div>
     </div>
-    <div class="bottom-block">
+      <div class="bottom-block">
       <div class="bn">
         <span class="de-txt">
           ℹ️ Diese Seite dient als direkter Start- und
@@ -595,17 +588,13 @@ details p{
         </span>
       </div>
       <div class="sub-ct">
-        <span class="de-txt">
-          ℹ️ Wichtige Reise-Hinweise (Klicken)
-        </span>
-        <span class="en-txt">
-          ℹ️ Important Travel Tips (Click)
-        </span>
+        <span class="de-txt">ℹ️ Wichtige Reise-Hinweise (Klicken)</span>
+        <span class="en-txt">ℹ️ Important Travel Tips (Click)</span>
       </div>
       <details>
         <summary>
           <span class="de-txt">🛂 Einreise & Dokumente weltweit</span>
-    <span class="en-txt">🛂 Entry & Documents Worldwide</span>
+          <span class="en-txt">🛂 Entry & Documents Worldwide</span>
         </summary>
         <p>
           <span class="de-txt">
@@ -673,6 +662,27 @@ details p{
 <a href="#_" class="lb-x"><span class="de-txt">✖ Schließen</span>
 <span class="en-txt">✖ Close</span></a>
 <img src="20250205_181003.jpg" alt="4"></div>
+
+<div id="lb_feedback" class="lb">
+  <a href="#_" class="lb-bg"></a>
+  <div class="box" style="position:relative; z-index:1001; max-width:440px; width:100%; margin:auto; padding:20px; background:#fff; border-radius:12px;">
+    <a href="#_" class="lb-x" style="top:10px; right:10px; position:absolute;"><span class="de-txt">✖ Schließen</span><span class="en-txt">✖ Close</span></a>
+    <div class="ct" style="margin-top:15px;">
+      <span class="de-txt">💬 Kritik, Hinweise & Lob</span>
+      <span class="en-txt">💬 Feedback & Comments</span>
+    </div>
+    <form action="HIER_FORMULAR_URL_EINTRAGEN" method="POST" style="display:flex; flex-direction:column; gap:10px; margin-top:10px;">
+      <input type="text" name="name" required placeholder="Name" style="height:32px; padding:0 8px; border:1px solid #0284c7; border-radius:6px;">
+      <input type="email" name="email" required placeholder="E-Mail" style="height:32px; padding:0 8px; border:1px solid #0284c7; border-radius:6px;">
+      <textarea name="message" required placeholder="Kritik, Hinweise oder Lob..." style="height:100px; padding:8px; border:1px solid #0284c7; border-radius:6px; resize:none; font-family:sans-serif;"></textarea>
+      <button type="submit" class="pw-btn" style="height:36px; width:100%;">
+        <span class="de-txt">✉️ Absenden</span>
+        <span class="en-txt">✉️ Submit</span>
+      </button>
+    </form>
+  </div>
+</div>
+
 <script>
 const PASS="123";
 let ok=false;
