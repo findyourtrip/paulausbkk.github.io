@@ -362,6 +362,7 @@ details p{
   z-index:999;padding:20px
 }
 .lb:target{display:flex}
+#lb_danke{z-index:3000}
 .lb img{
   max-width:94vw;max-height:88vh;border-radius:10px;
   border:2px solid #7dd3fc;
@@ -456,152 +457,69 @@ details p{
         <label for="lang-en" class="flg flg-en" onclick="setLang('en')">🇬🇧</label>
       </div>
     </div>
-    <div class="cp">
-      <a id="b1" href="/reise-alert/meine-hotelsuche.html" class="seg locked">
-        <span class="lock-ico">🔒 </span>
-        <span class="de-txt">🏨 Hotelsuche</span>
-        <span class="en-txt">🏨 Hotel Search</span>
-      </a>
-      <a id="b2" href="/reise-alert/meine-flugbuchungen.html" class="seg locked">
-        <span class="lock-ico">🔒 </span>
-        <span class="de-txt">✈️ Meine Flugbuchungen ➡️</span>
-        <span class="en-txt">✈️ My Flight Bookings ➡️</span>
-      </a>
-      <a id="b3" href="/reise-alert/index.html" class="seg locked">
-        <span class="lock-ico">🔒 </span>
-        <span class="de-txt">✈️ Flugsuche ➡️</span>
-        <span class="en-txt">✈️ Flight Search ➡️</span>
-      </a>
-      <a id="b_feedback" href="#lb_feedback" class="seg locked">
-        <span class="lock-ico">🔒 </span>
-        <span class="de-txt">💬 Kritik, Hinweise & Lob</span>
-        <span class="en-txt">💬 Feedback & Comments</span>
-      </a>
-    </div>
-  </div>
+    <div id="f1" class="lb">
+  <a href="#_" class="lb-bg"></a>
+  <a href="#_" class="lb-x"><span class="de-txt">✖ Schließen</span><span class="en-txt">✖ Close</span></a>
+  <img src="LiS.jpg" alt="1">
 </div>
-<div class="bento">
-  <div class="box wide">
-    <div class="pic">
-      <div class="ptxt">
-        <h2>
-          <span class="de-txt"><span class="fly-wide">Du willst fliegen? Dann klicke hier</span></span>
-          <span class="en-txt"><span class="fly-wide">Want to fly? Click here</span></span>
-        </h2>
-        <svg class="fly-arrow" viewBox="0 0 170 42" aria-hidden="true">
-          <polygon points="163,3 167,13 38,31 44,40 2,39 30,15 35,23"/>
-        </svg>
-        <a id="b4" href="/reise-alert/index.html" class="cta locked">
-          <span class="lock-ico">🔒 </span>
-          <span class="de-txt">✈️ Flugkonfiguration öffnen ➡️</span>
-          <span class="en-txt">✈️ Open Flight Search ➡️</span>
-        </a>
-      </div>
-    </div>
-  </div>
-  <div class="box">
-    <div class="ct">
-      <span>
-        <span class="de-txt">🌟 Unsere Reiseempfehlung die Philippinen</span>
-        <span class="en-txt">🌟 Our Travel Recommendation: The Philippines</span>
-      </span>
-      <span class="ct-sub">
-        <span class="de-txt">(Klicken zum Vergrößern)</span>
-        <span class="en-txt">(Click to enlarge)</span>
-      </span>
-    </div>
-    <div class="gal-grid">
-      <a href="#f1" class="gitem tall"><span class="gnum">1</span><img src="LiS.jpg" alt="Empfehlung 1"></a>
-      <a href="#f2" class="gitem sm"><span class="gnum">2</span><img src="Strand.jpg" alt="Empfehlung 2"></a>
-      <a href="#f3" class="gitem sm"><span class="gnum">3</span><img src="Strand2.jpg" alt="Empfehlung 3"></a>
-      <a href="#f4" class="gitem sm"><span class="gnum">4</span><img src="20250205_181003.jpg" alt="Empfehlung 4"></a>
-    </div>
-  </div>
-  <div class="box">
-    <div class="user-alert">
-      <div class="user-ct">
-        <span class="de-txt">⚠️ Wichtige Hinweise für Nutzer dieser Seite</span>
-        <span class="en-txt">⚠️ Important Notes for Users of this Site</span>
-      </div>
-      <div class="note-space">
-        <span class="de-txt">Immer wenn Sie auf den nachfolgenden Seiten einen solchen roten blinkenden Rahmen sehen, dann lesen Sie den Text darin bitte dringend, weil er wichtige Hinweise enthält.</span>
-        <span class="en-txt">Whenever you see a red blinking border like this on the following pages, please read the text inside urgently as it contains important information.</span>
-      </div>
-      <div class="pw-row">
-        <span class="pw-msg" id="pm"></span>
-        <input type="password" class="pw-inp" id="pi" placeholder="Passwort..." onkeydown="if(event.key==='Enter')checkPw()">
-        <button type="button" class="pw-btn" id="pb" onclick="checkPw()">
-          <span class="de-txt">🔓 Freischalten</span>
-          <span class="en-txt">🔓 Unlock</span>
-        </button>
-      </div>
-    </div>
-    <div class="bottom-block">
-      <div class="bn">
-        <span class="de-txt">ℹ️ Diese Seite dient als direkter Start- und Konfigurationspunkt. Alle Buchungen, Preise sowie Gepäck- und Tarifauswahlen erfolgen direkt auf den jeweils verlinkten Anbieterseiten.</span>
-        <span class="en-txt">ℹ️ This page serves as a direct starting and configuration point. All bookings, prices, baggage and fare selections take place directly on the linked provider websites.</span>
-      </div>
-      <div class="sub-ct">
-        <span class="de-txt">ℹ️ Wichtige Reise-Hinweise (Klicken)</span>
-        <span class="en-txt">ℹ️ Important Travel Tips (Click)</span>
-      </div>
-      <details>
-        <summary><span class="de-txt">🛃 Einreise & Dokumente weltweit</span><span class="en-txt">🛃 Entry & Documents Worldwide</span></summary>
-        <p><span class="de-txt">Reisepass auf Gültigkeit prüfen (oft mindestens 6 Monate) und eventuelle Einreise-Registrierungen rechtzeitig vor Abflug online ausfüllen.</span><span class="en-txt">Check passport validity (often at least 6 months) and complete any required online travel registrations before departure.</span></p>
-      </details>
-      <details>
-        <summary><span class="de-txt">🧳 Flüge & Gepäckregeln</span><span class="en-txt">🧳 Flights & Baggage Rules</span></summary>
-        <p><span class="de-txt">Günstige Basistarife sind oft ohne Aufgabegepäck – bitte direkt auf der gewählten Anbieterseite beim Buchen hinzufügen.</span><span class="en-txt">Low basic fares often exclude checked luggage – please add baggage directly on the provider website during booking.</span></p>
-      </details>
-      <details>
-        <summary><span class="de-txt">🏨 Hotelbuchung & Stornierung</span><span class="en-txt">🏨 Hotel Booking & Cancellation</span></summary>
-        <p><span class="de-txt">Bei weltweiten Hotelbuchungen auf kostenlose Stornierungsfristen und lokale Steuern vor Ort achten.</span><span class="en-txt">When booking hotels worldwide, pay attention to free cancellation deadlines and local taxes on site.</span></p>
-      </details>
-    </div>
-  </div>
+<div id="f2" class="lb">
+  <a href="#_" class="lb-bg"></a>
+  <a href="#_" class="lb-x"><span class="de-txt">✖ Schließen</span><span class="en-txt">✖ Close</span></a>
+  <img src="Strand.jpg" alt="2">
 </div>
-<div id="f1" class="lb"><a href="#_" class="lb-bg"></a><a href="#_" class="lb-x"><span class="de-txt">✖ Schließen</span><span class="en-txt">✖ Close</span></a><img src="LiS.jpg" alt="1"></div>
-<div id="f2" class="lb"><a href="#_" class="lb-bg"></a><a href="#_" class="lb-x"><span class="de-txt">✖ Schließen</span><span class="en-txt">✖ Close</span></a><img src="Strand.jpg" alt="2"></div>
-<div id="f3" class="lb"><a href="#_" class="lb-bg"></a><a href="#_" class="lb-x"><span class="de-txt">✖ Schließen</span><span class="en-txt">✖ Close</span></a><img src="Strand2.jpg" alt="3"></div>
-<div id="f4" class="lb"><a href="#_" class="lb-bg"></a><a href="#_" class="lb-x"><span class="de-txt">✖ Schließen</span><span class="en-txt">✖ Close</span></a><img src="20250205_181003.jpg" alt="4"></div>
+<div id="f3" class="lb">
+  <a href="#_" class="lb-bg"></a>
+  <a href="#_" class="lb-x"><span class="de-txt">✖ Schließen</span><span class="en-txt">✖ Close</span></a>
+  <img src="Strand2.jpg" alt="3">
+</div>
+<div id="f4" class="lb">
+  <a href="#_" class="lb-bg"></a>
+  <a href="#_" class="lb-x"><span class="de-txt">✖ Schließen</span><span class="en-txt">✖ Close</span></a>
+  <img src="20250205_181003.jpg" alt="4">
+</div>
 
 <div id="lb_feedback" class="lb">
   <a href="#_" class="lb-bg"></a>
   <div class="box" style="position:relative;z-index:1001;max-width:440px;width:100%;margin:auto;padding:20px;background:#fff;border-radius:12px;">
-    <a href="#_" class="lb-x" style="top:10px;right:10px;position:absolute;"><span class="de-txt">✖ Schließen</span><span class="en-txt">✖ Close</span></a>
+    <a href="#_" class="lb-x" style="top:10px;right:10px;position:absolute;">
+      <span class="de-txt">✖ Schließen</span>
+      <span class="en-txt">✖ Close</span>
+    </a>
     <div class="ct" style="margin-top:15px;">
       <span class="de-txt">💬 Kritik, Hinweise & Lob</span>
       <span class="en-txt">💬 Feedback & Comments</span>
     </div>
-    <form
-      action="https://submit-form.com/FQHJy0Ga5"
-      method="POST"
-      style="display:flex;flex-direction:column;gap:10px;margin-top:10px;">
-      <input type="hidden" name="_redirect" value="https://paulausbkk.github.io/#lb_danke">
+    <form action="https://submit-form.com" method="POST" style="display:flex;flex-direction:column;gap:10px;margin-top:10px;">
+      <input type="hidden" name="_redirect" value="https://github.io">
       <input type="text" name="name" required placeholder="Name" style="height:32px;padding:0 8px;border:1px solid #0284c7;border-radius:6px;">
       <input type="email" name="email" required placeholder="E-Mail" style="height:32px;padding:0 8px;border:1px solid #0284c7;border-radius:6px;">
       <textarea name="message" required placeholder="Kritik, Hinweise oder Lob..." style="height:100px;padding:8px;border:1px solid #0284c7;border-radius:6px;resize:none;font-family:sans-serif;"></textarea>
-      <button type="submit" class="pw-btn" style="height:36px;width:100%;"><span class="de-txt">✉️ Absenden</span><span class="en-txt">✉️ Submit</span></button>
+      <button type="submit" class="pw-btn" style="height:36px;width:100%;">
+        <span class="de-txt">✉️ Absenden</span>
+        <span class="en-txt">✉️ Submit</span>
+      </button>
     </form>
   </div>
 </div>
 
-<div id="lb_danke" class="lb">
+<div id="lb_danke" class="lb" style="z-index:3000;">
   <a href="#_" class="lb-bg"></a>
-  <div class="box" style="position:relative;z-index:1001;max-width:420px;width:100%;margin:auto;padding:24px;background:#fff;border-radius:12px;text-align:center;">
-    <a href="#_" class="lb-x" style="top:10px;right:10px;position:absolute;"><span class="de-txt">✖ Schließen</span><span class="en-txt">✖ Close</span></a>
+  <div class="box" style="position:relative;z-index:3001;max-width:420px;width:100%;margin:auto;padding:24px;background:#fff;border-radius:12px;text-align:center;">
+    <a href="#_" class="lb-x" style="top:10px;right:10px;position:absolute;">
+      <span class="de-txt">✖ Schließen</span>
+      <span class="en-txt">✖ Close</span>
+    </a>
     <div style="font-size:2.4rem;margin-bottom:8px;">✅</div>
     <div class="ct" style="border:none;font-size:1.1rem;color:#15803d;">
-      <span class="de-txt">Vielen Dank! Deine Nachricht wurde erfolgreich versendet.</span>
-      <span class="en-txt">Thank you! Your message has been sent successfully.</span>
+      <span class="de-txt">Mail wurde versandt! Vielen Dank für deine Nachricht.</span>
+      <span class="en-txt">Mail has been sent! Thank you for your message.</span>
     </div>
     <p style="font-size:.82rem;color:#475569;margin:6px 0 0 0;">
-      <span class="de-txt">Du wirst automatisch zur Startseite zurückgeleitet...</span>
-      <span class="en-txt">Returning automatically to the start page...</span>
+      <span class="de-txt">Du wirst in 5 Sekunden zur Startseite zurückgeleitet...</span>
+      <span class="en-txt">Returning to start page in 5 seconds...</span>
     </p>
   </div>
 </div>
-
 <script>
 const PASS="123";
 let ok=false;
@@ -714,11 +632,15 @@ new Array("b1","b2","b3","b4","b_feedback").forEach(function(id){
 });
 function checkDanke(){
   if(window.location.hash==="#lb_danke"){
+    const w=document.getElementById("wOverlay");
+    const c=document.getElementById("enter-chk");
+    if(w)w.style.display="none";
+    if(c)c.checked=true;
     setTimeout(function(){
       if(window.location.hash==="#lb_danke"){
         window.location.hash="#_";
       }
-    },4000);
+    },5000);
   }
 }
 window.addEventListener("hashchange",checkDanke);
@@ -731,3 +653,8 @@ try{
 </script>
 </body>
 </html>
+
+
+
+
+    
