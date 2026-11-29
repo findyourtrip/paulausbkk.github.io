@@ -578,7 +578,7 @@ details p{
       <span class="en-txt">💬 Feedback & Comments</span>
     </div>
     <form action="https://submit-form.com/FQHJy0Ga5" method="POST" style="display:flex;flex-direction:column;gap:10px;margin-top:10px;">
-      <input type="hidden" name="_redirect" value="https://paulausbkk.github.io/#lb_danke">
+      <input type="hidden" name="_redirect" value="https://paulausbkk.github.io/?gesendet=1">
       <input type="text" name="name" required placeholder="Name" style="height:32px;padding:0 8px;border:1px solid #0284c7;border-radius:6px;">
       <input type="email" name="email" required placeholder="E-Mail" style="height:32px;padding:0 8px;border:1px solid #0284c7;border-radius:6px;">
       <textarea name="message" required placeholder="Kritik, Hinweise oder Lob..." style="height:100px;padding:8px;border:1px solid #0284c7;border-radius:6px;resize:none;font-family:sans-serif;"></textarea>
@@ -718,6 +718,19 @@ new Array("b1","b2","b3","b4","b_feedback").forEach(function(id){
   }
 });
 function checkDanke(){
+  if(window.location.search.indexOf("gesendet=1")!==-1){
+    const w=document.getElementById("wOverlay");
+    const c=document.getElementById("enter-chk");
+    const d=document.getElementById("lb_danke");
+    if(w)w.style.display="none";
+    if(c)c.checked=true;
+    if(d)d.style.display="flex";
+    setTimeout(function(){
+      if(d)d.style.display="none";
+      window.history.replaceState(null,"",window.location.pathname);
+    },5000);
+  }
+}
   if(window.location.hash==="#lb_danke"){
     const w=document.getElementById("wOverlay");
     const c=document.getElementById("enter-chk");
