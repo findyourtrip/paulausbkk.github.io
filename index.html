@@ -4,6 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
 <title>🌴 Suche mit paulausbkk dein Hotel und dein Flug weltweit</title>
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#0f2942">
+<link rel="apple-touch-icon" href="/Strand.jpg">
 <style>
 :root{--d:#0c4a6e;--t:#0f172a;--b:#bae6fd;--v:#0284c7}
 html,body{
@@ -738,6 +741,11 @@ try{
   if(savedLang==="en"||savedLang==="de")setLang(savedLang);
   if(sessionStorage.getItem("pab_ok")==="1")unlock();
 }catch(e){}
+</script>
+<script>
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('/sw.js');
+  }
 </script>
 </body>
 </html>
