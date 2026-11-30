@@ -400,8 +400,13 @@ details p{
   .note-space{font-size:.76rem}
   .bn{font-size:.7rem;padding:5px 8px}
   summary{font-size:.74rem}
-  details p{font-size:.72rem}
+details p{font-size:.72rem}
+  .gal-grid{grid-template-rows:repeat(2,82px)}
+  .gitem.tall{grid-row:span 1}
+  .gitem.mob-only{display:block;grid-column:1;grid-row:2}
+  .gitem.sm:not(.mob-only){grid-column:2}
 }
+@media(min-width:601px){.mob-only{display:none}}
 </style>
 </head>
 <body>
