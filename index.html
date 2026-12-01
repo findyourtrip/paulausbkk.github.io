@@ -157,7 +157,7 @@ html,body{
 }
 .hdr-top{
   display:flex;align-items:center;justify-content:space-between;
-  gap:10px;width:100%;max-width:960px;padding-bottom:6px;
+  gap:10px;width:100%;max-width:1030px;padding-bottom:6px;
   border-bottom:1px solid rgba(125,211,252,.22)
 }
 .tit{
@@ -168,15 +168,15 @@ html,body{
   text-shadow:0 2px 10px rgba(56,189,248,.35)
 }
 .tit-left{
-  width:155px;
+  width:156px;
   flex-shrink:0;
   text-align:right;
-  padding-right:10px;
+  padding-right:14px;
   box-sizing:border-box;
   white-space:nowrap
 }
 .tit-right{
-  padding-left:105px;
+  padding-left:104px;
   white-space:nowrap
 }
 .tit-logo-wrap{
@@ -226,10 +226,10 @@ html,body{
 }
 .hdr-bot{
   display:flex;align-items:center;justify-content:flex-start;
-  gap:8px;flex-wrap:wrap;width:100%;max-width:960px
+  gap:8px;width:100%;max-width:1030px
 }
 .cp{
-  display:flex;gap:6px;align-items:center;flex-wrap:wrap;
+  display:flex;gap:6px;align-items:center;flex-wrap:nowrap;
   justify-content:flex-end;width:100%;padding-left:272px;
   box-sizing:border-box
 }
@@ -246,7 +246,7 @@ html,body{
   }
   .hdr-tools{margin-left:0}
   .hdr-bot{justify-content:center;max-width:100%}
-  .cp{justify-content:center;padding-left:0}
+  .cp{flex-wrap:wrap;justify-content:center;padding-left:0}
 }
 .seg{
   font-size:.74rem;padding:5px 10px;border-radius:6px;
@@ -288,9 +288,9 @@ body.unlocked .lock-ico{display:none}
 .pic-logo-wrap{
   position:absolute;
   right:8px;
-  top:6px;
-  bottom:6px;
-  height:calc(100% - 12px);
+  top:8px;
+  bottom:8px;
+  height:calc(100% - 16px);
   aspect-ratio:1/1;
   overflow:hidden;
   border-radius:18px;
@@ -685,7 +685,7 @@ details p{
           Immer wenn Sie auf den nachfolgenden Seiten einen solchen roten blinkenden Rahmen sehen,
           dann lesen Sie den Text darin bitte dringend, weil er wichtige Hinweise enthält.
         </span>
-        <span class="en-txt">
+         <span class="en-txt">
           Whenever you see a red blinking border like this on the following pages,
           please read the text inside urgently as it contains important information.
         </span>
