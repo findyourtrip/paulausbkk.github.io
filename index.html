@@ -155,17 +155,20 @@ html,body{
   flex-shrink:0;border:1px solid #1e3a8a;
   box-shadow:0 4px 14px rgba(15,41,66,.22)
 }
+.hdr-top{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:10px;width:100%;padding-bottom:6px;
+  border-bottom:1px solid rgba(125,211,252,.22)
+}
 .tit{
-  font-weight:800;color:#f0f9ff;margin:0;width:100%;
-  box-sizing:border-box;
+  font-weight:800;color:#f0f9ff;margin:0;
   display:flex;justify-content:flex-start;align-items:center;
-  font-size:clamp(1.02rem,2.05vw,1.54rem);
-  line-height:1.15;letter-spacing:.03em;padding-bottom:6px;
-  border-bottom:1px solid rgba(125,211,252,.22);
+  font-size:clamp(1.02rem,1.95vw,1.48rem);
+  line-height:1.15;letter-spacing:.03em;
   text-shadow:0 2px 10px rgba(56,189,248,.35)
 }
 .tit-left{
-  width:206px;
+  width:155px;
   flex-shrink:0;
   text-align:right;
   padding-right:10px;
@@ -173,12 +176,12 @@ html,body{
   white-space:nowrap
 }
 .tit-right{
-  padding-left:108px;
+  padding-left:105px;
   white-space:nowrap
 }
 .tit-logo-wrap{
   position:absolute;
-  left:222px;
+  left:172px;
   top:0;
   bottom:0;
   height:100%;
@@ -198,23 +201,9 @@ html,body{
   transform:scale(1.38);
   display:block
 }
-@media(max-width:1020px){
-  .tit{
-    flex-wrap:wrap;justify-content:center;text-align:center;
-    gap:8px;letter-spacing:.01em
-  }
-  .tit-left{width:auto;padding-right:0;text-align:center}
-  .tit-right{padding-left:0;white-space:normal}
-  .tit-logo-wrap{
-    position:static;height:36px;width:36px;border-radius:8px
-  }
-}
-.hdr-bot{
-  display:flex;align-items:center;justify-content:flex-start;
-  gap:8px;flex-wrap:wrap;width:100%
-}
 .hdr-tools{
-  display:flex;align-items:center;gap:5px;flex-shrink:0
+  display:flex;align-items:center;gap:5px;flex-shrink:0;
+  margin-left:auto
 }
 .mbtn{
   background:#1e3a8a;color:#fff;border:1px solid #60a5fa;
@@ -232,11 +221,26 @@ html,body{
   font-weight:bold;cursor:pointer;white-space:nowrap;
   user-select:none
 }
+.hdr-bot{
+  display:flex;align-items:center;justify-content:flex-start;
+  gap:8px;flex-wrap:wrap;width:100%
+}
 .cp{
   display:flex;gap:6px;align-items:center;flex-wrap:wrap;
-  justify-content:flex-start;margin-left:156px
+  justify-content:flex-start;margin-left:272px
 }
-@media(max-width:1020px){
+@media(max-width:1100px){
+  .hdr-top{flex-wrap:wrap;justify-content:center}
+  .tit{
+    flex-wrap:wrap;justify-content:center;text-align:center;
+    gap:8px;letter-spacing:.01em
+  }
+  .tit-left{width:auto;padding-right:0;text-align:center}
+  .tit-right{padding-left:0;white-space:normal}
+  .tit-logo-wrap{
+    position:static;height:36px;width:36px;border-radius:8px
+  }
+  .hdr-tools{margin-left:0}
   .hdr-bot{justify-content:center}
   .cp{justify-content:center;margin-left:0}
 }
@@ -531,17 +535,17 @@ details p{
   <div class="tit-logo-wrap">
     <img src="FindyourTrip.jpg" alt="FyT Logo">
   </div>
-  <h1 class="tit">
-    <span class="tit-left">
-      🌴 <span class="de-txt">Suche mit</span>
-      <span class="en-txt">Search with</span>
-    </span>
-    <span class="tit-right">
-      <span class="de-txt">dein Hotel und deinen Flug weltweit ✈️</span>
-      <span class="en-txt">your hotel and your flight worldwide ✈️</span>
-    </span>
-  </h1>
-  <div class="hdr-bot">
+  <div class="hdr-top">
+    <h1 class="tit">
+      <span class="tit-left">
+        <span class="de-txt">Suche mit</span>
+        <span class="en-txt">Search with</span>
+      </span>
+      <span class="tit-right">
+        <span class="de-txt">dein Hotel und deinen Flug weltweit ✈️</span>
+        <span class="en-txt">your hotel and your flight worldwide ✈️</span>
+      </span>
+    </h1>
     <div class="hdr-tools">
       <button type="button" class="mbtn" id="mbtn" onclick="toggleBgm()">🔇 Musik Aus</button>
       <div class="langs">
@@ -549,6 +553,8 @@ details p{
         <label for="lang-en" class="flg flg-en" onclick="setLang('en')">🇬🇧</label>
       </div>
     </div>
+  </div>
+  <div class="hdr-bot">
     <div class="cp">
       <a id="b1" href="/reise-alert/meine-hotelsuche.html" class="seg locked">
         <span class="lock-ico">🔒 </span>
@@ -632,16 +638,27 @@ details p{
   </div>
   <div class="box">
     <div class="user-alert">
-      <!-- Zweisprachige Warnhinweise und Passwort-Formular -->
-      <div class="user-ct">...</div>
-      <div class="note-space">...</div>
+      <div class="user-ct">
+        <span class="de-txt">⚠️ Wichtige Hinweise für Nutzer dieser Seite</span>
+        <span class="en-txt">⚠️ Important Notes for Users of this Site</span>
+      </div>
+      <div class="note-space">
+        <span class="de-txt">
+          Immer wenn Sie auf den nachfolgenden Seiten einen solchen roten blinkenden Rahmen sehen,
+          dann lesen Sie den Text darin bitte dringend, weil er wichtige Hinweise enthält.
+        </span>
+        <span class="en-txt">
+          Whenever you see a red blinking border like this on the following pages,
+          please read the text inside urgently as it contains important information.
+        </span>
+      </div>
       <div class="pw-row">
         <span class="pw-msg" id="pm"></span>
         <input type="password" class="pw-inp" id="pi" placeholder="Passwort..." onkeydown="if(event.key==='Enter')checkPw()">
         <button type="button" class="pw-btn" id="pb" onclick="checkPw()">OK</button>
       </div>
     </div>
-<div class="bn">
+     <div class="bn">
       <span class="de-txt">ℹ️ Hinweis: Beim Klick auf Flug- oder Hotelsuche wirst du zu geprüften Partnerseiten weitergeleitet.</span>
       <span class="en-txt">ℹ️ Note: Clicking on flight or hotel search redirects you to verified partner sites.</span>
     </div>
@@ -905,12 +922,13 @@ try{
 </html>
 
 
-
   
-
-  
-
 
 
 
     
+
+
+
+
+  
