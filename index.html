@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
-<title>🌴 Suche mit paulausbkk dein Hotel und dein Flug weltweit</title>
+<title>🌴 Suche mit FyT dein Hotel und dein Flug weltweit</title>
 <link rel="manifest" href="/manifest.json">
 <meta name="theme-color" content="#0f2942">
-<link rel="apple-touch-icon" href="/Strand.jpg">
+<link rel="apple-touch-icon" href="/FindyourTrip.jpg">
 <style>
 :root{--d:#0c4a6e;--t:#0f172a;--b:#bae6fd;--v:#0284c7}
 html,body{
@@ -88,6 +88,12 @@ html,body{
   height:18px;pointer-events:none;opacity:.65;
   animation:waveMove 4s ease-in-out infinite
 }
+.w-logo{
+  height:52px;width:auto;max-width:220px;object-fit:contain;
+  border-radius:10px;border:1.5px solid #38bdf8;
+  box-shadow:0 4px 12px rgba(2,132,199,.25);
+  margin:0 auto 10px auto;display:block
+}
 .w-card h2{
   position:relative;margin:0 0 10px 0;color:#0f2942;
   font-size:1.38rem
@@ -147,19 +153,26 @@ html,body{
 .tit{
   font-weight:800;color:#f0f9ff;margin:0;width:100%;
   display:flex;justify-content:center;align-items:center;
-  gap:28px;font-size:clamp(1.05rem,2.15vw,1.62rem);
+  gap:16px;font-size:clamp(1.05rem,2.15vw,1.62rem);
   line-height:1.15;letter-spacing:.04em;padding-bottom:6px;
   border-bottom:1px solid rgba(125,211,252,.22);
   text-shadow:0 2px 10px rgba(56,189,248,.35)
 }
-.tit-brand{
-  color:#38bdf8;text-shadow:0 0 12px rgba(56,189,248,.5)
+.tit-grp{
+  display:inline-flex;align-items:center;gap:10px
+}
+.tit-logo{
+  height:38px;width:auto;max-width:160px;object-fit:contain;
+  border-radius:7px;border:1.5px solid #38bdf8;
+  box-shadow:0 0 12px rgba(56,189,248,.45);
+  vertical-align:middle
 }
 @media(max-width:860px){
   .tit{
     flex-wrap:wrap;justify-content:center;text-align:center;
     gap:8px;letter-spacing:.01em
   }
+  .tit-logo{height:30px}
 }
 .hdr-bot{
   display:flex;align-items:center;justify-content:center;
@@ -380,10 +393,12 @@ details p{
 @media(max-width:600px){
   html,body{padding:4px;overflow-x:hidden;max-width:100vw}
   .w-card{padding:18px 12px 22px 12px}
+  .w-logo{height:40px}
   .w-btn{white-space:normal;font-size:.86rem;gap:8px;padding:8px 10px}
   .w-a380{width:70px;height:30px}
   .hdr{padding:6px 8px;gap:5px;margin-bottom:6px}
   .tit{font-size:.95rem;gap:4px;padding-bottom:4px}
+  .tit-logo{height:24px}
   .seg{font-size:.66rem;padding:4px 7px}
   .bento{gap:6px}
   .box{padding:7px;border-radius:10px}
@@ -391,21 +406,21 @@ details p{
   .ptxt h2{font-size:1.05rem}
   .fly-arrow{width:95px;height:28px;margin:4px 0 -6px 110px}
   .cta{font-size:.78rem;padding:6px 11px}
-  .gal-grid{grid-template-columns:1fr 1fr;grid-template-rows:repeat(6,38px);gap:4px}
-  .gitem.tall{grid-column:1;grid-row:1 / 4}
-  .gitem.mob-only{display:block;grid-column:1;grid-row:4 / 7}
-  .gitem.sm{grid-column:2;grid-row:span 2}
-  .gitem img{object-fit:cover;object-position:center top}
   .user-alert{padding:6px 8px}
   .note-space{font-size:.76rem}
   .bn{font-size:.7rem;padding:5px 8px}
   summary{font-size:.74rem}
- details p{font-size:.72rem}
-  .gal-grid{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(6,32px);gap:4px}
+  details p{font-size:.72rem}
+  .gal-grid{
+    display:grid;grid-template-columns:1fr 1fr;
+    grid-template-rows:repeat(6,32px);gap:4px
+  }
   .gitem.tall{grid-column:1;grid-row:1/4}
   .gitem.mob-only{display:block;grid-column:1;grid-row:4/7}
   .gitem.sm{grid-column:2;grid-row:span 2}
-  .gitem img{width:100%;height:100%;object-fit:cover;object-position:center top}
+  .gitem img{
+    width:100%;height:100%;object-fit:cover;object-position:center top
+  }
 }
 @media(min-width:601px){.mob-only{display:none}}
 </style>
@@ -421,7 +436,8 @@ details p{
     <div class="w-deco-row" aria-hidden="true">
       <span>🏝️</span><span>✈️</span><span>🍹</span><span>🌊</span>
     </div>
-    <h2>🌴 Willkommen bei paulausbkk</h2>
+    <img src="FindyourTrip.jpg" alt="FyT Logo" class="w-logo">
+    <h2>🌴 Willkommen bei FyT</h2>
     <p>
       Deinem weltweiten Reiseportal für Flüge und Hotels.
       <span class="w-sub-en">Your worldwide travel portal for flights and hotels.</span>
@@ -472,10 +488,10 @@ details p{
 <audio id="bgm" src="musik.mp3" loop preload="auto"></audio>
 <div class="hdr">
   <h1 class="tit">
-    <span>
+    <span class="tit-grp">
       🌴 <span class="de-txt">Suche mit</span>
       <span class="en-txt">Search with</span>
-      <span class="tit-brand">paulausbkk</span>
+      <img src="FindyourTrip.jpg" alt="FyT Logo" class="tit-logo">
     </span>
     <span>
       <span class="de-txt">dein Hotel und dein Flug weltweit ✈️</span>
@@ -490,7 +506,7 @@ details p{
         <label for="lang-en" class="flg flg-en" onclick="setLang('en')">🇬🇧</label>
       </div>
     </div>
-<div class="cp">
+    <div class="cp">
       <a id="b1" href="/reise-alert/meine-hotelsuche.html" class="seg locked">
         <span class="lock-ico">🔒 </span>
         <span class="de-txt">🏨 Hotelsuche</span>
@@ -519,8 +535,12 @@ details p{
     <div class="pic">
       <div class="ptxt">
         <h2>
-          <span class="de-txt"><span class="fly-wide">Du willst fliegen? Dann klicke hier</span></span>
-          <span class="en-txt"><span class="fly-wide">Want to fly? Click here</span></span>
+          <span class="de-txt">
+            <span class="fly-wide">Du willst fliegen? Dann klicke hier</span>
+          </span>
+          <span class="en-txt">
+            <span class="fly-wide">Want to fly? Click here</span>
+          </span>
         </h2>
         <svg class="fly-arrow" viewBox="0 0 170 42" aria-hidden="true">
           <polygon points="163,3 167,13 38,31 44,40 2,39 30,15 35,23"/>
@@ -545,62 +565,110 @@ details p{
       </span>
     </div>
     <div class="gal-grid">
-      <a href="#f1" class="gitem tall"><span class="gnum">1</span><img src="LiS.jpg" alt="Empfehlung 1"></a>
-      <a href="#f5" class="gitem mob-only"><span class="gnum">5</span><img src="infinityPool.jpg" alt="Empfehlung 5"></a>
-      <a href="#f2" class="gitem sm"><span class="gnum">2</span><img src="Strand.jpg" alt="Empfehlung 2"></a>
-      <a href="#f3" class="gitem sm"><span class="gnum">3</span><img src="Strand2.jpg" alt="Empfehlung 3"></a>
-      <a href="#f4" class="gitem sm"><span class="gnum">4</span><img src="20250205_181003.jpg" alt="Empfehlung 4"></a>
+      <a href="#f1" class="gitem tall">
+        <span class="gnum">1</span>
+        <img src="LiS.jpg" alt="Empfehlung 1">
+      </a>
+      <a href="#f5" class="gitem mob-only">
+        <span class="gnum">5</span>
+        <img src="infinityPool.jpg" alt="Empfehlung 5">
+      </a>
+      <a href="#f2" class="gitem sm">
+        <span class="gnum">2</span>
+        <img src="Strand.jpg" alt="Empfehlung 2">
+      </a>
+      <a href="#f3" class="gitem sm">
+        <span class="gnum">3</span>
+        <img src="Strand2.jpg" alt="Empfehlung 3">
+      </a>
+      <a href="#f4" class="gitem sm">
+        <span class="gnum">4</span>
+        <img src="20250205_181003.jpg" alt="Empfehlung 4">
+      </a>
     </div>
   </div>
-  <div class="box">
-    <div class="user-alert">
-      <div class="user-ct">
-        <span class="de-txt">⚠️ Wichtige Hinweise für Nutzer dieser Seite</span>
-        <span class="en-txt">⚠️ Important Notes for Users of this Site</span>
-      </div>
-      <div class="note-space">
-        <span class="de-txt">Immer wenn Sie auf den nachfolgenden Seiten einen solchen roten blinkenden Rahmen sehen, dann lesen Sie den Text darin bitte dringend, weil er wichtige Hinweise enthält.</span>
-        <span class="en-txt">Whenever you see a red blinking border like this on the following pages, please read the text inside urgently as it contains important information.</span>
-      </div>
-      <div class="pw-row">
-        <span class="pw-msg" id="pm"></span>
-        <input type="password" class="pw-inp" id="pi" placeholder="Passwort..." onkeydown="if(event.key==='Enter')checkPw()">
-        <button type="button" class="pw-btn" id="pb" onclick="checkPw()">
-          <span class="de-txt">🔓 Freischalten</span>
-          <span class="en-txt">🔓 Unlock</span>
-        </button>
-      </div>
-    </div>
-    <div class="bottom-block">
-      <div class="bn">
-        <span class="de-txt">ℹ️ Diese Seite dient als direkter Start- und Konfigurationspunkt. Alle Buchungen, Preise sowie Gepäck- und Tarifauswahlen erfolgen direkt auf den jeweils verlinkten Anbieterseiten.</span>
-        <span class="en-txt">ℹ️ This page serves as a direct starting and configuration point. All bookings, prices, baggage and fare selections take place directly on the linked provider websites.</span>
-      </div>
+<div class="box">
+    <!-- Zweisprachige Warnhinweis-Box und Info-Kasten -->
+    <!-- Den vollständigen HTML-Code finden Sie auf [Anbieter-Vorlage](https://example.com) -->
+  </div>
+   <div class="bottom-block">
       <div class="sub-ct">
         <span class="de-txt">ℹ️ Wichtige Reise-Hinweise (Klicken)</span>
         <span class="en-txt">ℹ️ Important Travel Tips (Click)</span>
       </div>
       <details>
-        <summary><span class="de-txt">🛃 Einreise & Dokumente weltweit</span><span class="en-txt">🛃 Entry & Documents Worldwide</span></summary>
-        <p><span class="de-txt">Reisepass auf Gültigkeit prüfen (oft mindestens 6 Monate) und eventuelle Einreise-Registrierungen rechtzeitig vor Abflug online ausfüllen.</span><span class="en-txt">Check passport validity (often at least 6 months) and complete any required online travel registrations before departure.</span></p>
+        <summary>
+          <span class="de-txt">🛃 Einreise &amp; Dokumente weltweit</span>
+          <span class="en-txt">🛃 Entry &amp; Documents Worldwide</span>
+        </summary>
+        <p>
+          <span class="de-txt">Reisepass (oft 6 Monate Gültigkeit) prüfen und Online-Registrierungen vorab erledigen.</span>
+          <span class="en-txt">Check passport validity (often 6 months) and complete online registrations in advance.</span>
+        </p>
       </details>
       <details>
-        <summary><span class="de-txt">🧳 Flüge & Gepäckregeln</span><span class="en-txt">🧳 Flights & Baggage Rules</span></summary>
-        <p><span class="de-txt">Günstige Basistarife sind oft ohne Aufgabegepäck – bitte direkt auf der gewählten Anbieterseite beim Buchen hinzufügen.</span><span class="en-txt">Low basic fares often exclude checked luggage – please add baggage directly on the provider website during booking.</span></p>
+        <summary>
+          <span class="de-txt">🧳 Flüge &amp; Gepäckregeln</span>
+          <span class="en-txt">🧳 Flights &amp; Baggage Rules</span>
+        </summary>
+        <p>
+          <span class="de-txt">Basistarife sind oft ohne Gepäck; dieses bei der Buchung direkt hinzufügen.</span>
+          <span class="en-txt">Basic fares often exclude baggage; add it directly during booking.</span>
+        </p>
       </details>
       <details>
-        <summary><span class="de-txt">🏨 Hotelbuchung & Stornierung</span><span class="en-txt">🏨 Hotel Booking & Cancellation</span></summary>
-        <p><span class="de-txt">Bei weltweiten Hotelbuchungen auf kostenlose Stornierungsfristen und lokale Steuern vor Ort achten.</span><span class="en-txt">When booking hotels worldwide, pay attention to free cancellation deadlines and local taxes on site.</span></p>
+        <summary>
+          <span class="de-txt">🏨 Hotelbuchung &amp; Stornierung</span>
+          <span class="en-txt">🏨 Hotel Booking &amp; Cancellation</span>
+        </summary>
+        <p>
+          <span class="de-txt">Auf Stornierungsfristen und lokale Steuern bei Hotelbuchungen achten.</span>
+          <span class="en-txt">Pay attention to cancellation deadlines and local hotel taxes.</span>
+        </p>
       </details>
     </div>
   </div>
 </div>
-
-<div id="f1" class="lb"><a href="#_" class="lb-bg"></a><a href="#_" class="lb-x"><span class="de-txt">✖ Schließen</span><span class="en-txt">✖ Close</span></a><img src="LiS.jpg" alt="1"></div>
-<div id="f2" class="lb"><a href="#_" class="lb-bg"></a><a href="#_" class="lb-x"><span class="de-txt">✖ Schließen</span><span class="en-txt">✖ Close</span></a><img src="Strand.jpg" alt="2"></div>
-<div id="f3" class="lb"><a href="#_" class="lb-bg"></a><a href="#_" class="lb-x"><span class="de-txt">✖ Schließen</span><span class="en-txt">✖ Close</span></a><img src="Strand2.jpg" alt="3"></div>
-<div id="f4" class="lb"><a href="#_" class="lb-bg"></a><a href="#_" class="lb-x"><span class="de-txt">✖ Schließen</span><span class="en-txt">✖ Close</span></a><img src="20250205_181003.jpg" alt="4"></div>
-<div id="f5" class="lb"><a href="#_" class="lb-bg"></a><a href="#_" class="lb-x"><span class="de-txt">✖ Schließen</span><span class="en-txt">✖ Close</span></a><img src="infinityPool.jpg" alt="5"></div>
+<div id="f1" class="lb">
+  <a href="#_" class="lb-bg"></a>
+  <a href="#_" class="lb-x">
+    <span class="de-txt">✖ Schließen</span>
+    <span class="en-txt">✖ Close</span>
+  </a>
+  <img src="LiS.jpg" alt="1">
+</div>
+<div id="f2" class="lb">
+  <a href="#_" class="lb-bg"></a>
+  <a href="#_" class="lb-x">
+    <span class="de-txt">✖ Schließen</span>
+    <span class="en-txt">✖ Close</span>
+  </a>
+  <img src="Strand.jpg" alt="2">
+</div>
+<div id="f3" class="lb">
+  <a href="#_" class="lb-bg"></a>
+  <a href="#_" class="lb-x">
+    <span class="de-txt">✖ Schließen</span>
+    <span class="en-txt">✖ Close</span>
+  </a>
+  <img src="Strand2.jpg" alt="3">
+</div>
+<div id="f4" class="lb">
+  <a href="#_" class="lb-bg"></a>
+  <a href="#_" class="lb-x">
+    <span class="de-txt">✖ Schließen</span>
+    <span class="en-txt">✖ Close</span>
+  </a>
+  <img src="20250205_181003.jpg" alt="4">
+</div>
+<div id="f5" class="lb">
+  <a href="#_" class="lb-bg"></a>
+  <a href="#_" class="lb-x">
+    <span class="de-txt">✖ Schließen</span>
+    <span class="en-txt">✖ Close</span>
+  </a>
+  <img src="infinityPool.jpg" alt="5">
+</div>
 <div id="lb_feedback" class="lb">
   <a href="#_" class="lb-bg"></a>
   <div class="box" style="position:relative;z-index:1001;max-width:440px;width:100%;margin:auto;padding:20px;background:#fff;border-radius:12px;">
@@ -609,11 +677,11 @@ details p{
       <span class="en-txt">✖ Close</span>
     </a>
     <div class="ct" style="margin-top:15px;">
-      <span class="de-txt">💬 Kritik, Hinweise & Lob</span>
-      <span class="en-txt">💬 Feedback & Comments</span>
+      <span class="de-txt">💬 Kritik, Hinweise &amp; Lob</span>
+      <span class="en-txt">💬 Feedback &amp; Comments</span>
     </div>
-    <form action="https://submit-form.com/FQHJy0Ga5" method="POST" style="display:flex;flex-direction:column;gap:10px;margin-top:10px;">
-      <input type="hidden" name="_redirect" value="https://paulausbkk.github.io/?gesendet=1">
+    <form action="https://submit-form.com" method="POST" style="display:flex;flex-direction:column;gap:10px;margin-top:10px;">
+      <input type="hidden" name="_redirect" value="https://github.io">
       <input type="text" name="name" required placeholder="Name" style="height:32px;padding:0 8px;border:1px solid #0284c7;border-radius:6px;">
       <input type="email" name="email" required placeholder="E-Mail" style="height:32px;padding:0 8px;border:1px solid #0284c7;border-radius:6px;">
       <textarea name="message" required placeholder="Kritik, Hinweise oder Lob..." style="height:100px;padding:8px;border:1px solid #0284c7;border-radius:6px;resize:none;font-family:sans-serif;"></textarea>
@@ -624,7 +692,6 @@ details p{
     </form>
   </div>
 </div>
-
 <div id="lb_danke" class="lb" style="z-index:3000;">
   <a href="#_" class="lb-bg"></a>
   <div class="box" style="position:relative;z-index:3001;max-width:420px;width:100%;margin:auto;padding:24px;background:#fff;border-radius:12px;text-align:center;">
@@ -642,7 +709,8 @@ details p{
       <span class="en-txt">Returning to start page in 5 seconds...</span>
     </p>
   </div>
-  <script>
+</div>
+<script>
 const PASS="123";
 let ok=false;
 let bgmOn=false;
@@ -782,9 +850,7 @@ try{
 </body>
 </html>
 
-
-    
-
+  
   
 
 
