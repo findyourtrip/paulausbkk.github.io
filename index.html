@@ -157,7 +157,7 @@ html,body{
 }
 .hdr-top{
   display:flex;align-items:center;justify-content:space-between;
-  gap:10px;width:100%;padding-bottom:6px;
+  gap:10px;width:100%;max-width:960px;padding-bottom:6px;
   border-bottom:1px solid rgba(125,211,252,.22)
 }
 .tit{
@@ -206,7 +206,7 @@ html,body{
 }
 .hdr-tools{
   display:flex;align-items:center;gap:5px;flex-shrink:0;
-  margin-left:auto
+  margin-left:18px
 }
 .mbtn{
   background:#1e3a8a;color:#fff;border:1px solid #60a5fa;
@@ -226,14 +226,15 @@ html,body{
 }
 .hdr-bot{
   display:flex;align-items:center;justify-content:flex-start;
-  gap:8px;flex-wrap:wrap;width:100%
+  gap:8px;flex-wrap:wrap;width:100%;max-width:960px
 }
 .cp{
   display:flex;gap:6px;align-items:center;flex-wrap:wrap;
-  justify-content:flex-start;margin-left:272px
+  justify-content:flex-end;width:100%;padding-left:272px;
+  box-sizing:border-box
 }
 @media(max-width:1100px){
-  .hdr-top{flex-wrap:wrap;justify-content:center}
+  .hdr-top{flex-wrap:wrap;justify-content:center;max-width:100%}
   .tit{
     flex-wrap:wrap;justify-content:center;text-align:center;
     gap:8px;letter-spacing:.01em
@@ -244,8 +245,8 @@ html,body{
     position:static;height:36px;width:36px;border-radius:8px
   }
   .hdr-tools{margin-left:0}
-  .hdr-bot{justify-content:center}
-  .cp{justify-content:center;margin-left:0}
+  .hdr-bot{justify-content:center;max-width:100%}
+  .cp{justify-content:center;padding-left:0}
 }
 .seg{
   font-size:.74rem;padding:5px 10px;border-radius:6px;
@@ -286,11 +287,11 @@ body.unlocked .lock-ico{display:none}
 }
 .pic-logo-wrap{
   position:absolute;
-  right:26px;
-  top:50%;
-  transform:translateY(-50%);
-  width:118px;
-  height:118px;
+  right:8px;
+  top:6px;
+  bottom:6px;
+  height:calc(100% - 12px);
+  aspect-ratio:1/1;
   overflow:hidden;
   border-radius:18px;
   border:2px solid #7dd3fc;
@@ -303,7 +304,7 @@ body.unlocked .lock-ico{display:none}
   transition:transform .2s,box-shadow .2s
 }
 .pic-logo-wrap:hover{
-  transform:translateY(-50%) scale(1.04);
+  transform:scale(1.03);
   box-shadow:0 0 28px rgba(125,211,252,.9),0 8px 22px rgba(0,0,0,.6)
 }
 .pic-logo-wrap img{
@@ -354,7 +355,7 @@ body.unlocked .lock-ico{display:none}
 @media(max-width:740px){
   .fly-wide{transform:none}
   .fly-arrow{width:130px;margin:10px 0 -12px 232px}
-  .pic-logo-wrap{width:76px;height:76px;right:14px;border-radius:12px}
+  .pic-logo-wrap{right:6px;top:6px;bottom:6px;border-radius:12px}
 }
 .cta{
   display:inline-block;background:#0284c7;color:#fff;
@@ -479,7 +480,7 @@ details p{
   .bento{gap:6px}
   .box{padding:7px;border-radius:10px}
   .pic{min-height:110px;padding:8px 10px;background-size:cover}
-  .pic-logo-wrap{width:54px;height:54px;right:10px;border-radius:10px}
+  .pic-logo-wrap{right:5px;top:5px;bottom:5px;border-radius:10px}
   .ptxt h2{font-size:1.05rem}
   .fly-arrow{width:95px;height:28px;margin:4px 0 -6px 110px}
   .cta{font-size:.78rem;padding:6px 11px}
@@ -684,7 +685,7 @@ details p{
           Immer wenn Sie auf den nachfolgenden Seiten einen solchen roten blinkenden Rahmen sehen,
           dann lesen Sie den Text darin bitte dringend, weil er wichtige Hinweise enthält.
         </span>
-       <span class="en-txt">
+        <span class="en-txt">
           Whenever you see a red blinking border like this on the following pages,
           please read the text inside urgently as it contains important information.
         </span>
@@ -858,6 +859,7 @@ function updBgmLabel(){
 }
 function startBgm(){
   bgmOn=true;
+  try{localStorage.setItem("pab_bgm","on");}catch(e){}
   updBgmLabel();
   const a=document.getElementById("bgm");
   if(a){
@@ -867,6 +869,7 @@ function startBgm(){
 }
 function stopBgm(){
   bgmOn=false;
+  try{localStorage.setItem("pab_bgm","off");}catch(e){}
   updBgmLabel();
   const a=document.getElementById("bgm");
   if(a)a.pause();
@@ -883,7 +886,13 @@ function enterPortal(){
   const c=document.getElementById("enter-chk");
   if(w)w.style.display="none";
   if(c)c.checked=true;
-  startBgm();
+  let savedBgm="on";
+  try{savedBgm=localStorage.getItem("pab_bgm")||"on";}catch(e){}
+  if(savedBgm==="off"){
+    stopBgm();
+  }else{
+    startBgm();
+  }
 }
 const wb=document.getElementById("wEnterBtn");
 if(wb){
@@ -965,11 +974,3 @@ try{
 </script>
 </body>
 </html>
-
-
-  
-
-  
-
-
-  
