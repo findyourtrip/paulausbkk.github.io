@@ -192,7 +192,10 @@ html,body{
   border:1.5px solid #38bdf8;
   box-shadow:0 0 14px rgba(56,189,248,.55);
   background:#0a2a5e;
-  z-index:5
+  z-index:5;
+  display:block;
+  cursor:zoom-in;
+  text-decoration:none
 }
 .tit-logo-wrap img{
   width:100%;
@@ -281,6 +284,35 @@ body.unlocked .lock-ico{display:none}
   background:linear-gradient(180deg,rgba(15,41,66,.72) 0%,
     rgba(15,41,66,.18) 50%,rgba(15,41,66,.75) 100%)
 }
+.pic-logo-wrap{
+  position:absolute;
+  right:26px;
+  top:50%;
+  transform:translateY(-50%);
+  width:118px;
+  height:118px;
+  overflow:hidden;
+  border-radius:18px;
+  border:2px solid #7dd3fc;
+  box-shadow:0 0 22px rgba(56,189,248,.65),0 6px 18px rgba(0,0,0,.5);
+  background:#0a2a5e;
+  z-index:3;
+  display:block;
+  cursor:zoom-in;
+  text-decoration:none;
+  transition:transform .2s,box-shadow .2s
+}
+.pic-logo-wrap:hover{
+  transform:translateY(-50%) scale(1.04);
+  box-shadow:0 0 28px rgba(125,211,252,.9),0 8px 22px rgba(0,0,0,.6)
+}
+.pic-logo-wrap img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  transform:scale(1.38);
+  display:block
+}
 .ptxt{
   position:relative;z-index:2;color:#fff;width:100%;
   display:flex;flex-direction:column;
@@ -322,6 +354,7 @@ body.unlocked .lock-ico{display:none}
 @media(max-width:740px){
   .fly-wide{transform:none}
   .fly-arrow{width:130px;margin:10px 0 -12px 232px}
+  .pic-logo-wrap{width:76px;height:76px;right:14px;border-radius:12px}
 }
 .cta{
   display:inline-block;background:#0284c7;color:#fff;
@@ -446,6 +479,7 @@ details p{
   .bento{gap:6px}
   .box{padding:7px;border-radius:10px}
   .pic{min-height:110px;padding:8px 10px;background-size:cover}
+  .pic-logo-wrap{width:54px;height:54px;right:10px;border-radius:10px}
   .ptxt h2{font-size:1.05rem}
   .fly-arrow{width:95px;height:28px;margin:4px 0 -6px 110px}
   .cta{font-size:.78rem;padding:6px 11px}
@@ -532,9 +566,9 @@ details p{
 </div>
 <audio id="bgm" src="musik.mp3" loop preload="auto"></audio>
 <div class="hdr">
-  <div class="tit-logo-wrap">
+  <a href="#f_logo" class="tit-logo-wrap" title="Logo vergrößern">
     <img src="FindyourTrip.jpg" alt="FyT Logo">
-  </div>
+  </a>
   <div class="hdr-top">
     <h1 class="tit">
       <span class="tit-left">
@@ -582,6 +616,9 @@ details p{
 <div class="bento">
   <div class="box wide">
     <div class="pic">
+      <a href="#f_logo" class="pic-logo-wrap" title="Logo vergrößern">
+        <img src="FindyourTrip.jpg" alt="FyT Logo">
+      </a>
       <div class="ptxt">
         <h2>
           <span class="de-txt">
@@ -636,7 +673,7 @@ details p{
       </a>
     </div>
   </div>
-  <div class="box">
+   <div class="box">
     <div class="user-alert">
       <div class="user-ct">
         <span class="de-txt">⚠️ Wichtige Hinweise für Nutzer dieser Seite</span>
@@ -647,7 +684,7 @@ details p{
           Immer wenn Sie auf den nachfolgenden Seiten einen solchen roten blinkenden Rahmen sehen,
           dann lesen Sie den Text darin bitte dringend, weil er wichtige Hinweise enthält.
         </span>
-        <span class="en-txt">
+       <span class="en-txt">
           Whenever you see a red blinking border like this on the following pages,
           please read the text inside urgently as it contains important information.
         </span>
@@ -658,7 +695,7 @@ details p{
         <button type="button" class="pw-btn" id="pb" onclick="checkPw()">OK</button>
       </div>
     </div>
-     <div class="bn">
+    <div class="bn">
       <span class="de-txt">ℹ️ Hinweis: Beim Klick auf Flug- oder Hotelsuche wirst du zu geprüften Partnerseiten weitergeleitet.</span>
       <span class="en-txt">ℹ️ Note: Clicking on flight or hotel search redirects you to verified partner sites.</span>
     </div>
@@ -699,6 +736,14 @@ details p{
       </details>
     </div>
   </div>
+</div>
+<div id="f_logo" class="lb">
+  <a href="#_" class="lb-bg"></a>
+  <a href="#_" class="lb-x">
+    <span class="de-txt">✖ Schließen</span>
+    <span class="en-txt">✖ Close</span>
+  </a>
+  <img src="FindyourTrip.jpg" alt="FyT Logo">
 </div>
 <div id="f1" class="lb">
   <a href="#_" class="lb-bg"></a>
@@ -924,11 +969,7 @@ try{
 
   
 
-
-
-    
-
-
+  
 
 
   
