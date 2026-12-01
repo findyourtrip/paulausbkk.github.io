@@ -1,6 +1,6 @@
 {
-  "name": "Reise-Alert – paulausbkk",
-  "short_name": "Reise-Alert",
+  "name": "FyT – Find your Trip",
+  "short_name": "FyT",
   "description": "Dein weltweites Reiseportal für Flüge und Hotels",
   "start_url": "/index.html",
   "scope": "/",
@@ -9,14 +9,14 @@
   "theme_color": "#0f2942",
   "icons": [
     {
-      "src": "/icon.png",
+      "src": "/FindyourTrip.jpg",
       "sizes": "192x192",
-      "type": "image/png"
+      "type": "image/jpeg"
     },
     {
-      "src": "/icon.png",
+      "src": "/FindyourTrip.jpg",
       "sizes": "512x512",
-      "type": "image/png"
+      "type": "image/jpeg"
     }
   ]
 }
