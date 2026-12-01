@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
-<title>🌴 Suche mit FyT dein Hotel und dein Flug weltweit</title>
+<title>🌴 Suche mit FyT dein Hotel und deinen Flug weltweit</title>
 <link rel="manifest" href="/manifest.json">
 <meta name="theme-color" content="#0f2942">
 <link rel="apple-touch-icon" href="/FindyourTrip.jpg">
@@ -144,6 +144,7 @@ html,body{
 .btn-p.p3{animation-delay:-11s}
 .btn-p.p4{animation-delay:-16.5s}
 .hdr{
+  position:relative;
   display:flex;flex-direction:column;gap:8px;
   background:linear-gradient(180deg,#0f2942 0%,#0c2238 100%);
   padding:9px 16px;border-radius:12px;margin-bottom:8px;
@@ -152,30 +153,38 @@ html,body{
 }
 .tit{
   font-weight:800;color:#f0f9ff;margin:0;width:100%;
+  box-sizing:border-box;
   display:flex;justify-content:center;align-items:center;
-  gap:16px;font-size:clamp(1.05rem,2.15vw,1.62rem);
-  line-height:1.15;letter-spacing:.04em;padding-bottom:6px;
+  padding-left:225px;
+  font-size:clamp(1.05rem,2.1vw,1.58rem);
+  line-height:1.15;letter-spacing:.03em;padding-bottom:6px;
   border-bottom:1px solid rgba(125,211,252,.22);
   text-shadow:0 2px 10px rgba(56,189,248,.35)
 }
-.tit-grp{
-  display:inline-flex;align-items:center;gap:10px
-}
 .tit-logo{
-  height:38px;width:auto;max-width:160px;object-fit:contain;
-  border-radius:7px;border:1.5px solid #38bdf8;
-  box-shadow:0 0 12px rgba(56,189,248,.45);
-  vertical-align:middle
+  position:absolute;
+  left:156px;
+  top:50%;
+  transform:translateY(-50%);
+  height:76px;
+  width:auto;
+  object-fit:contain;
+  border-radius:10px;
+  border:2px solid #38bdf8;
+  box-shadow:0 4px 16px rgba(56,189,248,.55);
+  z-index:5
 }
 @media(max-width:860px){
   .tit{
     flex-wrap:wrap;justify-content:center;text-align:center;
-    gap:8px;letter-spacing:.01em
+    gap:8px;letter-spacing:.01em;padding-left:0
   }
-  .tit-logo{height:30px}
+  .tit-logo{
+    position:static;transform:none;height:36px;margin-right:6px
+  }
 }
 .hdr-bot{
-  display:flex;align-items:center;justify-content:center;
+  display:flex;align-items:center;justify-content:space-between;
   gap:8px;flex-wrap:wrap;width:100%
 }
 .hdr-tools{
@@ -199,7 +208,11 @@ html,body{
 }
 .cp{
   display:flex;gap:6px;align-items:center;flex-wrap:wrap;
-  justify-content:center
+  justify-content:flex-end;margin-left:auto
+}
+@media(max-width:860px){
+  .hdr-bot{justify-content:center}
+  .cp{justify-content:center;margin-left:0}
 }
 .seg{
   font-size:.74rem;padding:5px 10px;border-radius:6px;
@@ -398,7 +411,7 @@ details p{
   .w-a380{width:70px;height:30px}
   .hdr{padding:6px 8px;gap:5px;margin-bottom:6px}
   .tit{font-size:.95rem;gap:4px;padding-bottom:4px}
-  .tit-logo{height:24px}
+  .tit-logo{height:28px}
   .seg{font-size:.66rem;padding:4px 7px}
   .bento{gap:6px}
   .box{padding:7px;border-radius:10px}
@@ -487,15 +500,11 @@ details p{
 </div>
 <audio id="bgm" src="musik.mp3" loop preload="auto"></audio>
 <div class="hdr">
+  <img src="FindyourTrip.jpg" alt="FyT Logo" class="tit-logo">
   <h1 class="tit">
-    <span class="tit-grp">
-      🌴 <span class="de-txt">Suche mit</span>
-      <span class="en-txt">Search with</span>
-      <img src="FindyourTrip.jpg" alt="FyT Logo" class="tit-logo">
-    </span>
     <span>
-      <span class="de-txt">dein Hotel und dein Flug weltweit ✈️</span>
-      <span class="en-txt">your hotel and flight worldwide ✈️</span>
+      🌴 <span class="de-txt">Suche dein Hotel und deinen Flug weltweit ✈️</span>
+      <span class="en-txt">Search your hotel and your flight worldwide ✈️</span>
     </span>
   </h1>
   <div class="hdr-bot">
@@ -524,8 +533,8 @@ details p{
       </a>
       <a id="b_feedback" href="#lb_feedback" class="seg locked">
         <span class="lock-ico">🔒 </span>
-        <span class="de-txt">💬 Kritik, Hinweise & Lob</span>
-        <span class="en-txt">💬 Feedback & Comments</span>
+        <span class="de-txt">💬 Lob, Hinweise &amp; Kritik</span>
+        <span class="en-txt">💬 Praise, Tips &amp; Feedback</span>
       </a>
     </div>
   </div>
@@ -587,11 +596,27 @@ details p{
       </a>
     </div>
   </div>
-<div class="box">
-    <!-- Zweisprachige Warnhinweis-Box und Info-Kasten -->
-    <!-- Den vollständigen HTML-Code finden Sie auf [Anbieter-Vorlage](https://example.com) -->
-  </div>
-   <div class="bottom-block">
+   <div class="box">
+    <div class="user-alert">
+      <div class="user-ct">
+        <span class="de-txt">⚠️ Wichtige Hinweise für Nutzer dieser Seite</span>
+        <span class="en-txt">⚠️ Important Notes for Users of this Site</span>
+      </div>
+      <div class="note-space">
+        <span class="de-txt">Immer wenn Sie auf den nachfolgenden Seiten einen solchen roten blinkenden Rahmen sehen, dann lesen Sie den Text darin bitte dringend, weil er wichtige Hinweise enthält.</span>
+        <span class="en-txt">Whenever you see a red blinking border like this on the following pages, please read the text inside urgently as it contains important information.</span>
+      </div>
+      <div class="pw-row">
+        <span class="pw-msg" id="pm"></span>
+        <input type="password" class="pw-inp" id="pi" placeholder="Passwort..." onkeydown="if(event.key==='Enter')checkPw()">
+        <button type="button" class="pw-btn" id="pb" onclick="checkPw()">OK</button>
+      </div>
+    </div>
+    <div class="bn">
+      <span class="de-txt">ℹ️ Hinweis: Beim Klick auf Flug- oder Hotelsuche wirst du zu geprüften Partnerseiten weitergeleitet.</span>
+      <span class="en-txt">ℹ️ Note: Clicking on flight or hotel search redirects you to verified partner sites.</span>
+    </div>
+    <div class="bottom-block">
       <div class="sub-ct">
         <span class="de-txt">ℹ️ Wichtige Reise-Hinweise (Klicken)</span>
         <span class="en-txt">ℹ️ Important Travel Tips (Click)</span>
@@ -677,14 +702,14 @@ details p{
       <span class="en-txt">✖ Close</span>
     </a>
     <div class="ct" style="margin-top:15px;">
-      <span class="de-txt">💬 Kritik, Hinweise &amp; Lob</span>
-      <span class="en-txt">💬 Feedback &amp; Comments</span>
+      <span class="de-txt">💬 Lob, Hinweise &amp; Kritik</span>
+      <span class="en-txt">💬 Praise, Tips &amp; Feedback</span>
     </div>
     <form action="https://submit-form.com" method="POST" style="display:flex;flex-direction:column;gap:10px;margin-top:10px;">
       <input type="hidden" name="_redirect" value="https://github.io">
       <input type="text" name="name" required placeholder="Name" style="height:32px;padding:0 8px;border:1px solid #0284c7;border-radius:6px;">
       <input type="email" name="email" required placeholder="E-Mail" style="height:32px;padding:0 8px;border:1px solid #0284c7;border-radius:6px;">
-      <textarea name="message" required placeholder="Kritik, Hinweise oder Lob..." style="height:100px;padding:8px;border:1px solid #0284c7;border-radius:6px;resize:none;font-family:sans-serif;"></textarea>
+      <textarea name="message" required placeholder="Lob, Hinweise oder Kritik..." style="height:100px;padding:8px;border:1px solid #0284c7;border-radius:6px;resize:none;font-family:sans-serif;"></textarea>
       <button type="submit" class="pw-btn" style="height:36px;width:100%;">
         <span class="de-txt">✉️ Absenden</span>
         <span class="en-txt">✉️ Submit</span>
@@ -850,8 +875,6 @@ try{
 </body>
 </html>
 
-  
-  
 
 
   
